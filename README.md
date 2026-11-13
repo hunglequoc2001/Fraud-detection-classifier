@@ -1,6 +1,6 @@
 # Beyond Transactions: Interpretable Machine Learning for Fraud Detection in Ethereum Accounts
 
-**Authors:** Lawrence Arkoh · Hung Le · Amirali Rayegan
+**Authors:**  Hung Le · Lawrence Arkoh · Amirali Rayegan
 
 ---
 
