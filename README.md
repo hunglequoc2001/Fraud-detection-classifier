@@ -1,8 +1,5 @@
 # Beyond Transactions: Interpretable Machine Learning for Fraud Detection in Ethereum Accounts
 
-**CSC-522 Final Project, Group 9**  
-North Carolina State University, Spring 2026
-
 **Authors:** Lawrence Arkoh · Hung Le · Amirali Rayegan
 
 ---
